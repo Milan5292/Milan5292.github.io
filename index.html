@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milankumar Chaudhary | Shopify Ecommerce Expert</title>
+<meta name="description" content="Shopify and Shopify Plus developer: themes, custom apps, Hydrogen storefronts and speed optimisation.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f6f4;--ink:#12261f;--mute:#52665e;--line:#c9d6cf;--accent:#0b6b4f;--on:#fff;--card:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e1b17;--ink:#e7f0ec;--mute:#9db3aa;--line:#2b443b;--accent:#5fd3a8;--on:#07140f;--card:#142620}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 'Instrument Sans',system-ui,sans-serif}
+main{max-width:960px;margin:auto;padding:32px 20px 64px}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.4rem,8vw,4.4rem);font-weight:800}
+h2{font-size:1.8rem;margin:56px 0 16px}
+h3{font-size:1.1rem}
+a{color:var(--accent)}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,5vw,48px)}
+.hero p{max-width:60ch;margin:14px 0}
+.role{font-size:1.25rem;color:var(--mute)}
+.variants,.links{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:18px 0}
+.variants li{border:1px solid var(--line);border-radius:8px;padding:4px 12px}
+.links a{display:inline-block;padding:12px 22px;border-radius:8px;border:2px solid var(--accent);font-weight:600;text-decoration:none}
+.links a:first-child{background:var(--accent);color:var(--on)}
+.row{display:grid;grid-template-columns:240px 1fr;gap:8px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.row p{color:var(--mute)}
+@media(max-width:640px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+<h1>Milankumar Chaudhary</h1>
+<p class="role">Shopify Ecommerce Expert</p>
+<p>I build, customise and speed up Shopify and Shopify Plus stores, with features that help raise conversion and average order value. 4 years of experience and 50+ projects across fashion, jewellery, health, B2B, furniture and industrial eCommerce.</p>
+<ul class="variants"><li>Theme development</li><li>Custom apps</li><li>Hydrogen</li><li>Speed optimisation</li></ul>
+<ul class="links" id="links"></ul>
+</header>
+
+<h2>Selected projects</h2>
+<div class="row"><h3>Plumbing &amp; lighting showroom</h3><p>Shopify Plus. Trade Pro registration, appointment booking, showroom locator, advanced filtering, delivery and pickup, loyalty and quote-request integrations.</p></div>
+<div class="row"><h3>Jewellery brand</h3><p>Shopify Plus. Custom bundler and upsells, Ajax cart drawer, dynamic filtering, review app and metafield-driven story blocks.</p></div>
+<div class="row"><h3>Health supplements brand</h3><p>Shopify Plus. Subscriptions with the Selling Plans API, product recommendation quiz and page speed work.</p></div>
+<div class="row"><h3>Industrial equipment brand</h3><p>Shopify Plus. B2B catalogue with metafield specifications, quote requests and dealer locator.</p></div>
+<div class="row"><h3>Premium accessories brand</h3><p>Age-verification gate, compliance-focused checkout changes and a product configurator with live preview.</p></div>
+<div class="row"><h3>Furniture &amp; homeware, Australia</h3><p>Multi-currency and regional shipping, custom collection tabs and promo banner management.</p></div>
+
+<h2>Apps and headless</h2>
+<div class="row"><h3>Collection Filter App</h3><p>For a hardware retailer with 100,000+ products and 100+ filters. JavaScript, GraphQL, server-side rendering and sync webhooks.</p></div>
+<div class="row"><h3>Age Verification App</h3><p>Blocks cart and checkout until age requirements are met.</p></div>
+<div class="row"><h3>Food-supply storefront</h3><p>Lead Hydrogen developer: landing and collection pages, dynamic registration, Metaobjects, Storefront API and Oxygen deployment.</p></div>
+
+<h2>Skills</h2>
+<div class="row"><h3>Shopify</h3><p>Online Store 2.0, Liquid, Shopify Plus, Hydrogen and Oxygen, custom apps, subscriptions, metafields and metaobjects</p></div>
+<div class="row"><h3>APIs</h3><p>GraphQL Admin and Storefront, REST, webhooks, Shopify Flow</p></div>
+<div class="row"><h3>Front end and tools</h3><p>JavaScript (ES6+), React, HTML5, CSS3, Ajax, jQuery, Git, Jira</p></div>
+<div class="row"><h3>Specialities</h3><p>Bundlers, configurators, cart drawers, filtering, age verification, multi-currency, B2B catalogues, Core Web Vitals, A/B testing</p></div>
+
+<h2>Experience and education</h2>
+<div class="row"><h3>July 2025 to present</h3><p>Shopify Ecommerce Expert, building Shopify Plus stores end to end.</p></div>
+<div class="row"><h3>May 2023 to June 2025</h3><p>Shopify Ecommerce Expert: theme, app and Hydrogen development.</p></div>
+<div class="row"><h3>2014 to 2017</h3><p>Bachelor of Computer Application, HNGU Patan</p></div>
+<div class="row"><h3>Languages</h3><p>Gujarati, Hindi, English</p></div>
+</main>
+<script>
+// Put your links between the quotes. Empty ones stay hidden.
+const contact = {
+  "Email me": "",        // e.g. mailto:you@example.com
+  "Upwork": "",          // your Upwork profile URL
+  "LinkedIn": "",
+  "GitHub": ""
+};
+for (const [label, url] of Object.entries(contact)) {
+  if (!url) continue;
+  const li = document.createElement('li'), a = document.createElement('a');
+  a.href = url; a.textContent = label; li.append(a);
+  document.getElementById('links').append(li);
+}
+</script>
+</body>
+</html>
